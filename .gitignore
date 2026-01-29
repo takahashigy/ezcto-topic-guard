@@ -1,0 +1,12 @@
+# Secrets (NEVER COMMIT)
+.env
+.dev.vars
+
+# Node
+node_modules/
+
+# Wrangler
+.wrangler/
+
+# OS
+.DS_Store

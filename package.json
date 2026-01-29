@@ -1,0 +1,10 @@
+{
+  "name": "ezcto-topic-guard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker: lock Telegram topics (only owner can talk) by auto-deleting messages",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}
